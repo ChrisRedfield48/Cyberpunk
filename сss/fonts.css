@@ -1,0 +1,30 @@
+@font-face {
+  font-family: 'Archangelsk';
+  font-weight: 400;
+  font-style: normal;
+  src: local("Archangelsk"),
+       url("../fonts/ofont.ru_Archangelsk.woff2") format('woff2'),
+       url("../fonts/ofont.ru_Archangelsk.woff") format('woff'),
+       url("../fonts/ofont.ru_Archangelsk.eot") format('eot');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Roboto';
+  font-weight: 400;
+  font-style: normal;
+  src: local("Roboto"),
+       url("../fonts/ofont.ru_Roboto.woff2") format('woff2'),
+       url("../fonts/ofont.ru_Roboto.woff") format('woff'),
+       url("../fonts/ofont.ru_Roboto.eot") format('eot');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-style: normal;
+  src: local("Roboto"),
+       url("../fonts/roboto-light.woff2") format('woff2'),
+       url("../fonts/roboto-light.woff") format('woff'),
+       url("../fonts/roboto-light.eot") format('eot');
+  font-display: swap;
+}
