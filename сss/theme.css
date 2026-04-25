@@ -1,0 +1,78 @@
+/* ======================== ТЕМЫ ======================== */
+
+/* Тёмная тема (по умолчанию) */
+:root {
+  --text-muted: #777777;
+  --promo-bg: #000000;
+  --promo-text: #ffffff;
+  --hp-bg: #F8F200;
+  --pc-game-bg: #000000;
+  --footer-bar-bg: #000000;
+  --footer-bar-text: #d1d1d1;
+  --transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Светлая тема */
+[data-theme="light"] {
+  --text-muted: #555555;
+  --promo-bg: #1a1a2e;
+  --promo-text: #f0f0f0;
+  --hp-bg: #ffe600;
+  --pc-game-bg: #111122;
+  --footer-bar-bg: #222222;
+  --footer-bar-text: #cccccc;
+}
+
+[data-theme="light"] .header {
+  background: url('../images/themes/11.png') center / cover no-repeat;
+}
+
+/* Применяем переменные к блокам */
+.Hight__city-description {
+  color: var(--text-muted);
+  transition: var(--transition);
+}
+
+.cyber__promo {
+  background-color: var(--promo-bg);
+  transition: var(--transition);
+}
+
+.xbox_vs_ps5 {
+  color: var(--promo-text);
+  transition: var(--transition);
+}
+
+.Play-and-survive {
+  color: var(--promo-text);
+  transition: var(--transition);
+}
+
+.hp__main {
+  background-color: var(--hp-bg);
+  transition: var(--transition);
+}
+
+.hp__pc-game {
+  background-color: var(--pc-game-bg);
+  transition: var(--transition);
+}
+
+.CD__PROJERK-RED {
+  background-color: var(--footer-bar-bg);
+  transition: var(--transition);
+}
+
+.jhp {
+  color: var(--footer-bar-text);
+  transition: var(--transition);
+}
+
+/* Форма — отдельно, без переменных */
+[data-theme="light"] .input-field {
+  color: #ffffff;
+}
+
+[data-theme="light"] .input-field::placeholder {
+  color: #aaaaaa;
+}
