@@ -10,6 +10,7 @@
   --footer-bar-bg: #000000;
   --footer-bar-text: #d1d1d1;
   --transition: background-color 0.4s ease, color 0.4s ease;
+  --cp: 0px;
 }
 
 /* Светлая тема */
@@ -21,11 +22,19 @@
   --pc-game-bg: #111122;
   --footer-bar-bg: #222222;
   --footer-bar-text: #cccccc;
+  --cp: 25px;
 }
 
 [data-theme="light"] .header {
   background: url('../images/themes/11.png') center / cover no-repeat;
 }
+[data-theme="light"] .cyber__promo::before{
+  content: none;
+}
+[data-theme="light"] .hp__main::after{
+  content: none;
+}
+
 
 /* Применяем переменные к блокам */
 .Hight__city-description {
@@ -36,6 +45,7 @@
 .cyber__promo {
   background-color: var(--promo-bg);
   transition: var(--transition);
+  padding-top: var(--cp);
 }
 
 .xbox_vs_ps5 {
